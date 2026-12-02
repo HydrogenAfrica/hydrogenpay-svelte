@@ -44,7 +44,7 @@ You should already have your api key, If not, go to [Profile & Settings](https:/
 		email="test@mail.com"
 		customerName="John Doe"
 		meta="ewr34we4w"
-		apiKey="PK_TEST_XXXXXXXXXXXXXXX"
+		apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 		description="Test description"
 		currency="NGN"
 		frequency={1}

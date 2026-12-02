@@ -8,7 +8,7 @@
 		email="test@mail.com"
 		customerName="John Doe"
 		meta="ewr34we4w"
-		apiKey="PK_TEST_XXXXXXXXXXXXXXX"
+		apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 		description="Test description"
 		currency="NGN"
 		frequency={1}
